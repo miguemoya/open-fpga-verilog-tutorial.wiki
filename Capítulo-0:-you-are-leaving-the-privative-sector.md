@@ -296,7 +296,6 @@ $ iceprog setbit.bin
 * [Proyecto Icestorm](http://www.clifford.at/icestorm/) ([Github](https://github.com/cliffordwolf/icestorm))
 * [Página personal de Clifford Wolf](http://www.clifford.at/)
 * [Sintetizador Yosys](http://www.clifford.at/yosys/) ([Github](https://github.com/YosysHQ/yosys))
-* [Emplazamiento y enrutado: arachne-pnr](https://github.com/cseed/arachne-pnr)
 * [Emplazamiento y enrutado: nextpnr](https://github.com/YosysHQ/nextpnr)
 * [Gtkwave](http://gtkwave.sourceforge.net/)
 * [Icarus Verilog](http://iverilog.icarus.com/) ([Github](https://github.com/steveicarus/iverilog))
